@@ -1,5 +1,10 @@
 # BYD_headunit_vuls
 BYD_headunit_vuls
+# Who discover this?
+
+Individual researcher: Zhou Gangsong
+Email: zgsnj123@gmail.com
+
 # CVE-2024-46442
 During testing of the BYD ATTO3, testers discovered that the vehicle's CAN bus supports automotive diagnostic functionality (a feature supported by the vast majority of vehicles). Typically, this functionality adheres to the ISO 14229 standard. Within this standard, the 0x27 service is used to provide authentication protection for sensitive operations such as firmware flashing, data reading, and writing.
 
